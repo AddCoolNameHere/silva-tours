@@ -2,7 +2,9 @@
    Silva Tours — mapa das aventuras de Simone & Angelo
    ============================================================ */
 
-const WORLD_VIEW = { center: [30, -30], zoom: 3 };
+const WORLD_VIEW = { center: [20, -30], zoom: 3 }; // provisório até os dados carregarem
+let worldBounds = null;   // enquadra todos os pins + casa (calculado em buildMap)
+let baseZoom = WORLD_VIEW.zoom;
 const CITY_ZOOM_THRESHOLD = 6;   // a partir daqui as cidades sempre aparecem
 const COUNTRY_RESET_ZOOM = 4;    // abaixo disso volta a mostrar países
 
@@ -15,6 +17,7 @@ const map = L.map('map', {
 });
 
 L.control.zoom({ position: 'bottomleft' }).addTo(map);
+window.stMap = map; // acesso via console p/ depuração
 
 L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
   attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
@@ -151,6 +154,13 @@ function buildMap(data) {
     homeMarker.addTo(map);
   }
 
+  // visão mundial: enquadra todos os países visitados + casa
+  const pts = data.countries.map(c => c.center);
+  if (data.home) pts.push(data.home.coords);
+  worldBounds = L.latLngBounds(pts).pad(0.12);
+  map.fitBounds(worldBounds, { animate: false });
+  baseZoom = map.getZoom();
+
   updateStats(data);
   updateLayers();
 }
@@ -183,7 +193,7 @@ function updateLayers() {
     if (!map.hasLayer(countryLayer)) map.addLayer(countryLayer);
     if (map.hasLayer(cityLayer)) map.removeLayer(cityLayer);
   }
-  const zoomedIn = map.getZoom() > WORLD_VIEW.zoom + 0.5;
+  const zoomedIn = map.getZoom() > baseZoom + 0.5;
   document.getElementById('btn-world').hidden = !zoomedIn;
 }
 
@@ -204,7 +214,8 @@ function focusCountry(country) {
 
 document.getElementById('btn-world').addEventListener('click', () => {
   activeCountry = null;
-  map.flyTo(WORLD_VIEW.center, WORLD_VIEW.zoom, { duration: 1.4 });
+  if (worldBounds) map.flyToBounds(worldBounds, { duration: 1.4 });
+  else map.flyTo(WORLD_VIEW.center, WORLD_VIEW.zoom, { duration: 1.4 });
 });
 
 /* ---------- Galeria ---------- */
