@@ -32,9 +32,15 @@ html, body {
   background: #e9dcc0;
 }
 
-/* filtro nos tiles → atlas antigo: terra creme-amarelada, mar verde-água */
+/* filtro nos tiles → atlas antigo: terra creme-amarelada, mar verde-água.
+   No zoom aproximado o filtro suaviza para a malha urbana não ficar amarela. */
 .leaflet-tile-pane {
   filter: sepia(.2) saturate(2.1) contrast(1.08) brightness(.94) hue-rotate(-4deg);
+  transition: filter .6s ease;
+}
+
+#map.zoom-detail .leaflet-tile-pane {
+  filter: sepia(.3) saturate(1.4) contrast(1.04) brightness(.97) hue-rotate(-6deg);
 }
 
 /* ---------- Textura de papel + vinheta ---------- */

@@ -195,6 +195,8 @@ function updateLayers() {
   }
   const zoomedIn = map.getZoom() > baseZoom + 0.5;
   document.getElementById('btn-world').hidden = !zoomedIn;
+  // suaviza o filtro dos tiles no zoom aproximado (malha urbana discreta)
+  document.getElementById('map').classList.toggle('zoom-detail', map.getZoom() >= 5);
 }
 
 map.on('zoomend', () => {
