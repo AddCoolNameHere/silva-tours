@@ -1,10 +1,10 @@
 {
-  "generated": "2026-07-22T14:03:51.351Z",
+  "generated": "2026-07-22T14:09:57.242Z",
   "home": {
     "name": "Casa",
     "coords": [
-      -23.5505,
-      -46.6333
+      -22.9068,
+      -43.1729
     ]
   },
   "countries": [
@@ -178,8 +178,8 @@
       "iso": "nl",
       "flag": "🇳🇱",
       "center": [
-        52.2,
-        5.3
+        52.3676,
+        4.9041
       ],
       "zoom": 7,
       "bounds": [
@@ -199,6 +199,79 @@
           "coords": [
             52.3676,
             4.9041
+          ],
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "franca",
+      "name": "França",
+      "iso": "fr",
+      "flag": "🇫🇷",
+      "center": [
+        48.8566,
+        2.3522
+      ],
+      "zoom": 6,
+      "bounds": [
+        [
+          42.3,
+          -4.8
+        ],
+        [
+          51.1,
+          8.3
+        ]
+      ],
+      "cities": [
+        {
+          "id": "paris",
+          "name": "Paris",
+          "coords": [
+            48.8566,
+            2.3522
+          ],
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "alemanha",
+      "name": "Alemanha",
+      "iso": "de",
+      "flag": "🇩🇪",
+      "center": [
+        51.1,
+        10.4
+      ],
+      "zoom": 6,
+      "bounds": [
+        [
+          47.3,
+          5.9
+        ],
+        [
+          55.1,
+          15
+        ]
+      ],
+      "cities": [
+        {
+          "id": "berlim",
+          "name": "Berlim",
+          "coords": [
+            52.52,
+            13.405
+          ],
+          "media": []
+        },
+        {
+          "id": "munique",
+          "name": "Munique",
+          "coords": [
+            48.1351,
+            11.582
           ],
           "media": []
         }

@@ -32,9 +32,9 @@ html, body {
   background: #e9dcc0;
 }
 
-/* filtro sépia nos tiles → aparência de mapa antigo */
+/* filtro nos tiles → atlas antigo: terra creme-amarelada, mar verde-água */
 .leaflet-tile-pane {
-  filter: sepia(.52) saturate(.72) contrast(.94) brightness(1.04) hue-rotate(-6deg);
+  filter: sepia(.2) saturate(2.1) contrast(1.08) brightness(.94) hue-rotate(-4deg);
 }
 
 /* ---------- Textura de papel + vinheta ---------- */
@@ -44,7 +44,7 @@ html, body {
   inset: 0;
   z-index: 2;
   pointer-events: none;
-  opacity: .5;
+  opacity: .38;
   mix-blend-mode: multiply;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .93 0 0 0 0 .87 0 0 0 0 .72 0 0 0 .35 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");
 }

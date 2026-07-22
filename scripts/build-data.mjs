@@ -226,7 +226,10 @@ async function main() {
       }));
     }
     const { defaultCities, ...rest } = c;
-    return { ...rest, cities };
+    const out = { ...rest, cities };
+    // país com uma única cidade → pin do país fica exatamente sobre ela
+    if (cities.length === 1) out.center = cities[0].coords;
+    return out;
   });
 
   const trips = {

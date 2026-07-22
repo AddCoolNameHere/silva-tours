@@ -2,7 +2,7 @@
   "note": "Lista de países visitados. A chave 'id' deve ser igual ao nome da pasta em photos/. As 'defaultCities' são exemplos exibidos enquanto o país ainda não tem fotos — somem sozinhas quando fotos reais chegarem. 'iso' é o código do país (bandeira).",
   "home": {
     "name": "Casa",
-    "coords": [-23.5505, -46.6333]
+    "coords": [-22.9068, -43.1729]
   },
   "countries": [
     {
@@ -67,6 +67,31 @@
       "bounds": [[50.75, 3.3], [53.6, 7.2]],
       "defaultCities": [
         { "name": "Amsterdã", "coords": [52.3676, 4.9041] }
+      ]
+    },
+    {
+      "id": "franca",
+      "name": "França",
+      "iso": "fr",
+      "flag": "🇫🇷",
+      "center": [46.6, 2.4],
+      "zoom": 6,
+      "bounds": [[42.3, -4.8], [51.1, 8.3]],
+      "defaultCities": [
+        { "name": "Paris", "coords": [48.8566, 2.3522] }
+      ]
+    },
+    {
+      "id": "alemanha",
+      "name": "Alemanha",
+      "iso": "de",
+      "flag": "🇩🇪",
+      "center": [51.1, 10.4],
+      "zoom": 6,
+      "bounds": [[47.3, 5.9], [55.1, 15.0]],
+      "defaultCities": [
+        { "name": "Berlim", "coords": [52.52, 13.405] },
+        { "name": "Munique", "coords": [48.1351, 11.582] }
       ]
     }
   ]
