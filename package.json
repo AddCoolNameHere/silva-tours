@@ -1,0 +1,14 @@
+{
+  "name": "silva-tours",
+  "version": "1.0.0",
+  "description": "Silva Tours — as aventuras de Simone e Angelo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-data.mjs",
+    "serve": "npx -y serve -l 8000 ."
+  },
+  "dependencies": {
+    "exifr": "^7.1.3"
+  }
+}

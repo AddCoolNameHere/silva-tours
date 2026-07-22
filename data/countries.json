@@ -1,0 +1,73 @@
+{
+  "note": "Lista de países visitados. A chave 'id' deve ser igual ao nome da pasta em photos/. As 'defaultCities' são exemplos exibidos enquanto o país ainda não tem fotos — somem sozinhas quando fotos reais chegarem. 'iso' é o código do país (bandeira).",
+  "home": {
+    "name": "Casa",
+    "coords": [-23.5505, -46.6333]
+  },
+  "countries": [
+    {
+      "id": "noruega",
+      "name": "Noruega",
+      "iso": "no",
+      "flag": "🇳🇴",
+      "center": [64.5, 12.0],
+      "zoom": 5,
+      "bounds": [[57.9, 4.0], [71.2, 31.1]],
+      "defaultCities": [
+        { "name": "Oslo", "coords": [59.9139, 10.7522] },
+        { "name": "Bergen", "coords": [60.3913, 5.3221] }
+      ]
+    },
+    {
+      "id": "portugal",
+      "name": "Portugal",
+      "iso": "pt",
+      "flag": "🇵🇹",
+      "center": [39.6, -8.0],
+      "zoom": 7,
+      "bounds": [[36.9, -9.6], [42.2, -6.2]],
+      "defaultCities": [
+        { "name": "Lisboa", "coords": [38.7223, -9.1393] },
+        { "name": "Porto", "coords": [41.1579, -8.6291] }
+      ]
+    },
+    {
+      "id": "espanha",
+      "name": "Espanha",
+      "iso": "es",
+      "flag": "🇪🇸",
+      "center": [40.2, -3.7],
+      "zoom": 6,
+      "bounds": [[36.0, -9.4], [43.8, 3.4]],
+      "defaultCities": [
+        { "name": "Madri", "coords": [40.4168, -3.7038] },
+        { "name": "Barcelona", "coords": [41.3874, 2.1686] }
+      ]
+    },
+    {
+      "id": "eua",
+      "name": "Estados Unidos",
+      "iso": "us",
+      "flag": "🇺🇸",
+      "center": [39.8, -98.6],
+      "zoom": 4,
+      "bounds": [[24.5, -125.0], [49.4, -66.9]],
+      "defaultCities": [
+        { "name": "Nova York", "coords": [40.7128, -74.006] },
+        { "name": "Orlando", "coords": [28.5383, -81.3792] }
+      ]
+    },
+    {
+      "id": "holanda",
+      "name": "Holanda",
+      "iso": "nl",
+      "flag": "🇳🇱",
+      "center": [52.2, 5.3],
+      "zoom": 7,
+      "bounds": [[50.75, 3.3], [53.6, 7.2]],
+      "defaultCities": [
+        { "name": "Amsterdã", "coords": [52.3676, 4.9041] }
+      ]
+    }
+  ]
+}

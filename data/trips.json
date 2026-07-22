@@ -1,0 +1,208 @@
+{
+  "generated": "2026-07-22T14:03:51.351Z",
+  "home": {
+    "name": "Casa",
+    "coords": [
+      -23.5505,
+      -46.6333
+    ]
+  },
+  "countries": [
+    {
+      "id": "noruega",
+      "name": "Noruega",
+      "iso": "no",
+      "flag": "🇳🇴",
+      "center": [
+        64.5,
+        12
+      ],
+      "zoom": 5,
+      "bounds": [
+        [
+          57.9,
+          4
+        ],
+        [
+          71.2,
+          31.1
+        ]
+      ],
+      "cities": [
+        {
+          "id": "oslo",
+          "name": "Oslo",
+          "coords": [
+            59.9139,
+            10.7522
+          ],
+          "media": []
+        },
+        {
+          "id": "bergen",
+          "name": "Bergen",
+          "coords": [
+            60.3913,
+            5.3221
+          ],
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "portugal",
+      "name": "Portugal",
+      "iso": "pt",
+      "flag": "🇵🇹",
+      "center": [
+        39.6,
+        -8
+      ],
+      "zoom": 7,
+      "bounds": [
+        [
+          36.9,
+          -9.6
+        ],
+        [
+          42.2,
+          -6.2
+        ]
+      ],
+      "cities": [
+        {
+          "id": "lisboa",
+          "name": "Lisboa",
+          "coords": [
+            38.7223,
+            -9.1393
+          ],
+          "media": []
+        },
+        {
+          "id": "porto",
+          "name": "Porto",
+          "coords": [
+            41.1579,
+            -8.6291
+          ],
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "espanha",
+      "name": "Espanha",
+      "iso": "es",
+      "flag": "🇪🇸",
+      "center": [
+        40.2,
+        -3.7
+      ],
+      "zoom": 6,
+      "bounds": [
+        [
+          36,
+          -9.4
+        ],
+        [
+          43.8,
+          3.4
+        ]
+      ],
+      "cities": [
+        {
+          "id": "madri",
+          "name": "Madri",
+          "coords": [
+            40.4168,
+            -3.7038
+          ],
+          "media": []
+        },
+        {
+          "id": "barcelona",
+          "name": "Barcelona",
+          "coords": [
+            41.3874,
+            2.1686
+          ],
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "eua",
+      "name": "Estados Unidos",
+      "iso": "us",
+      "flag": "🇺🇸",
+      "center": [
+        39.8,
+        -98.6
+      ],
+      "zoom": 4,
+      "bounds": [
+        [
+          24.5,
+          -125
+        ],
+        [
+          49.4,
+          -66.9
+        ]
+      ],
+      "cities": [
+        {
+          "id": "nova-york",
+          "name": "Nova York",
+          "coords": [
+            40.7128,
+            -74.006
+          ],
+          "media": []
+        },
+        {
+          "id": "orlando",
+          "name": "Orlando",
+          "coords": [
+            28.5383,
+            -81.3792
+          ],
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "holanda",
+      "name": "Holanda",
+      "iso": "nl",
+      "flag": "🇳🇱",
+      "center": [
+        52.2,
+        5.3
+      ],
+      "zoom": 7,
+      "bounds": [
+        [
+          50.75,
+          3.3
+        ],
+        [
+          53.6,
+          7.2
+        ]
+      ],
+      "cities": [
+        {
+          "id": "amsterda",
+          "name": "Amsterdã",
+          "coords": [
+            52.3676,
+            4.9041
+          ],
+          "media": []
+        }
+      ]
+    }
+  ]
+}
