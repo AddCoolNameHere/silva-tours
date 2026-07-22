@@ -1,5 +1,5 @@
 {
-  "generated": "2026-07-22T14:09:57.242Z",
+  "generated": "2026-07-22T14:16:55.435Z",
   "home": {
     "name": "Casa",
     "coords": [
@@ -272,6 +272,79 @@
           "coords": [
             48.1351,
             11.582
+          ],
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "argentina",
+      "name": "Argentina",
+      "iso": "ar",
+      "flag": "🇦🇷",
+      "center": [
+        -36.5,
+        -63.6
+      ],
+      "zoom": 4,
+      "bounds": [
+        [
+          -55.1,
+          -73.6
+        ],
+        [
+          -21.8,
+          -53.6
+        ]
+      ],
+      "cities": [
+        {
+          "id": "buenos-aires",
+          "name": "Buenos Aires",
+          "coords": [
+            -34.6037,
+            -58.3816
+          ],
+          "media": []
+        },
+        {
+          "id": "bariloche",
+          "name": "Bariloche",
+          "coords": [
+            -41.1335,
+            -71.3103
+          ],
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "chile",
+      "name": "Chile",
+      "iso": "cl",
+      "flag": "🇨🇱",
+      "center": [
+        -33.4489,
+        -70.6693
+      ],
+      "zoom": 4,
+      "bounds": [
+        [
+          -56,
+          -75.7
+        ],
+        [
+          -17.5,
+          -66.4
+        ]
+      ],
+      "cities": [
+        {
+          "id": "santiago",
+          "name": "Santiago",
+          "coords": [
+            -33.4489,
+            -70.6693
           ],
           "media": []
         }

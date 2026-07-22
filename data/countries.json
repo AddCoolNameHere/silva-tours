@@ -93,6 +93,31 @@
         { "name": "Berlim", "coords": [52.52, 13.405] },
         { "name": "Munique", "coords": [48.1351, 11.582] }
       ]
+    },
+    {
+      "id": "argentina",
+      "name": "Argentina",
+      "iso": "ar",
+      "flag": "🇦🇷",
+      "center": [-36.5, -63.6],
+      "zoom": 4,
+      "bounds": [[-55.1, -73.6], [-21.8, -53.6]],
+      "defaultCities": [
+        { "name": "Buenos Aires", "coords": [-34.6037, -58.3816] },
+        { "name": "Bariloche", "coords": [-41.1335, -71.3103] }
+      ]
+    },
+    {
+      "id": "chile",
+      "name": "Chile",
+      "iso": "cl",
+      "flag": "🇨🇱",
+      "center": [-35.7, -71.5],
+      "zoom": 4,
+      "bounds": [[-56.0, -75.7], [-17.5, -66.4]],
+      "defaultCities": [
+        { "name": "Santiago", "coords": [-33.4489, -70.6693] }
+      ]
     }
   ]
 }
